@@ -1,0 +1,12 @@
+cache/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+.venv/
+dist/
+build/
+*.egg
+.DS_Store
+poetry.lock
